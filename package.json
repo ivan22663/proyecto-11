@@ -1,0 +1,25 @@
+{
+  "name": "ia-animales-del-campo",
+  "version": "1.0.0",
+  "description": "Asistente con IA (Claude) para personas que tienen o quieren tener animales del campo, con respuestas según la raza.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "vite build && node --env-file-if-exists=.env server.js",
+    "build": "vite build",
+    "dev": "concurrently -n api,web -c green,yellow \"node --env-file-if-exists=.env --watch server.js\" \"vite\""
+  },
+  "dependencies": {
+    "@google/genai": "^3.6.1",
+    "dompurify": "^3.5.0",
+    "express": "^5.1.0",
+    "marked": "^18.3.0",
+    "unpdf": "2.1.0",
+    "vue": "^3.5.46"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.11",
+    "concurrently": "^10.0.7",
+    "vite": "^8.3.8"
+  }
+}

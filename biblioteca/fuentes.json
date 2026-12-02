@@ -1,0 +1,66 @@
+{
+  "fao-bpa-ganado-doble-proposito.pdf": {
+    "titulo": "Manual técnico de Buenas Prácticas Agropecuarias en la producción de ganado de doble propósito",
+    "autor": "FAO",
+    "anio": "2007",
+    "url": "https://www.fao.org/4/a1564s/a1564s00.pdf"
+  },
+  "fao-buenas-practicas-explotaciones-lecheras.pdf": {
+    "titulo": "Guía de buenas prácticas en explotaciones lecheras",
+    "autor": "FAO y Federación Internacional de Lechería",
+    "anio": "2012",
+    "url": "https://www.fao.org/4/ba0027s/ba0027s00.pdf"
+  },
+  "agrosavia-ganaderia-doble-proposito-excelencia-sanitaria-2019.pdf": {
+    "titulo": "Manual de ganadería bovina de doble propósito: proyectos de excelencia sanitaria",
+    "autor": "Agrosavia y VECOL",
+    "anio": "2019",
+    "url": "https://repository.agrosavia.co/handle/20.500.12324/37850"
+  },
+  "ica-recomendaciones-sanidad-inocuidad-ganaderos.pdf": {
+    "titulo": "Recomendaciones generales en sanidad e inocuidad para ganaderos",
+    "autor": "ICA",
+    "url": "https://www.ica.gov.co/getattachment/Areas/Pecuaria/Servicios/Inocuidad-en-las-Cadenas-Agroalimentarias/Recomendaciones-a-ganaderos-en-sanidad-e-inocuidad-1.pdf.aspx?lang=es-CO"
+  },
+  "fao-bpp-produccion-porcina-familiar.pdf": {
+    "titulo": "Buenas Prácticas Pecuarias para la producción y comercialización porcina familiar",
+    "autor": "FAO",
+    "url": "https://www.fao.org/4/i2094s/i2094s.pdf"
+  },
+  "agrosavia-manual-porcicultura-2005.pdf": {
+    "titulo": "Manual de porcicultura",
+    "autor": "Agrosavia (Corpoica)",
+    "anio": "2005",
+    "url": "https://repository.agrosavia.co/items/8309b17e-88c2-40ce-aaa9-a24a5c8dd612"
+  },
+  "agrosavia-produccion-ovinos-region-caribe-2023.pdf": {
+    "titulo": "Manual para la producción de ovinos en la región Caribe de Colombia",
+    "autor": "Agrosavia",
+    "anio": "2023",
+    "url": "https://repository.agrosavia.co/handle/20.500.12324/38194"
+  },
+  "agrosavia-guia-ovina-caprina-manejo-sanitario-2011.pdf": {
+    "titulo": "Guía técnica de producción ovina y caprina V: manejo y control sanitario",
+    "autor": "Agrosavia (Corpoica)",
+    "anio": "2011",
+    "url": "https://repository.agrosavia.co/handle/20.500.12324/13306"
+  },
+  "agrosavia-manual-avicultura-pequenos-productores-2013.pdf": {
+    "titulo": "Manual de avicultura para pequeños productores",
+    "autor": "Agrosavia (Corpoica)",
+    "anio": "2013",
+    "url": "https://repository.agrosavia.co/handle/20.500.12324/13293"
+  },
+  "fao-revision-desarrollo-avicola.pdf": {
+    "titulo": "Revisión del desarrollo avícola",
+    "autor": "FAO",
+    "anio": "2013",
+    "url": "https://www.fao.org/4/i3531s/i3531s.pdf"
+  },
+  "madr-manual-bienestar-animal-2020.pdf": {
+    "titulo": "Manual de condiciones de bienestar animal propias de cada especie de producción",
+    "autor": "Ministerio de Agricultura y Desarrollo Rural de Colombia",
+    "anio": "2020",
+    "url": "https://faolex.fao.org/docs/pdf/col223817.pdf"
+  }
+}

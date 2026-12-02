@@ -1,0 +1,117 @@
+/* Colores del modo claro */
+:root {
+  --fondo: #f7f4ec;
+  --superficie: #ffffff;
+  --superficie-2: #f0ebde;
+  --texto: #23251f;
+  --suave: #6d6a5f;
+  --borde: #e2dccb;
+  --verde: #2f6b3a;
+  --verde-claro: #4a8c4f;
+  --verde-suave: #e4efe1;
+  --trigo: #d9a441;
+  --trigo-suave: #f6ead0;
+  --rojo: #b9452f;
+  --burbuja-usuario: #2f6b3a;
+  --texto-usuario: #ffffff;
+  --sombra: 0 10px 30px rgba(40, 45, 30, 0.08);
+  --sombra-chica: 0 2px 8px rgba(40, 45, 30, 0.08);
+  --titulo: "Fraunces", Georgia, serif;
+  --cuerpo: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: light;
+}
+
+/* Colores del modo oscuro (automático según el sistema, o elegido con el botón) */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --fondo: #151712;
+    --superficie: #1f221b;
+    --superficie-2: #282c23;
+    --texto: #eceade;
+    --suave: #a6a392;
+    --borde: #33372c;
+    --verde: #5fa865;
+    --verde-claro: #79c17e;
+    --verde-suave: #243326;
+    --trigo: #e2b55a;
+    --trigo-suave: #3a3222;
+    --rojo: #e07a63;
+    --burbuja-usuario: #3c7d45;
+    --texto-usuario: #ffffff;
+    --sombra: 0 10px 30px rgba(0, 0, 0, 0.35);
+    --sombra-chica: 0 2px 8px rgba(0, 0, 0, 0.3);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --fondo: #151712;
+  --superficie: #1f221b;
+  --superficie-2: #282c23;
+  --texto: #eceade;
+  --suave: #a6a392;
+  --borde: #33372c;
+  --verde: #5fa865;
+  --verde-claro: #79c17e;
+  --verde-suave: #243326;
+  --trigo: #e2b55a;
+  --trigo-suave: #3a3222;
+  --rojo: #e07a63;
+  --burbuja-usuario: #3c7d45;
+  --texto-usuario: #ffffff;
+  --sombra: 0 10px 30px rgba(0, 0, 0, 0.35);
+  --sombra-chica: 0 2px 8px rgba(0, 0, 0, 0.3);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #app { height: 100%; }
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: var(--cuerpo);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+button { font: inherit; cursor: pointer; color: inherit; }
+button:focus-visible, textarea:focus-visible, a:focus-visible {
+  outline: 3px solid var(--trigo);
+  outline-offset: 2px;
+}
+
+/* Botón redondo con ícono, usado en varias partes */
+.boton-icono {
+  width: 40px;
+  height: 40px;
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid var(--borde);
+  background: var(--superficie);
+  color: var(--texto);
+  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+.boton-icono:hover:not(:disabled) { background: var(--superficie-2); }
+.boton-icono:active:not(:disabled) { transform: scale(0.95); }
+.boton-icono:disabled { opacity: 0.45; cursor: default; }
+
+.solo-lectores {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

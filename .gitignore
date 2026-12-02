@@ -1,0 +1,8 @@
+node_modules/
+dist/
+datos/
+.env
+
+# Manuales en PDF: tienen sus propias licencias (algunas solo de uso no comercial).
+# Los enlaces para descargarlos están en biblioteca/fuentes.json.
+biblioteca/*.pdf
